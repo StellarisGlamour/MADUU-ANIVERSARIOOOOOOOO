@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Feliz 16 Anos, Maduuuuuuuuuuuuuu </title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  /* ==== BASE ==== */
+  :root{
+    --lavender-1:#f7eaff;
+    --lavender-2:#e2c6f5;
+    --lavender-3:#b990e0;
+    --purple-deep:#5b3a8e;
+    --purple-night:#2a1450;
+    --gold-1:#fff4b0;
+    --gold-2:#f5d24a;
+    --gold-3:#c79a1f;
+    --pink:#ff7fb6;
+    --sun:#ffe07a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{overflow-x:hidden}
+  body{
+    font-family:'Quicksand',sans-serif;
+    background:
+      radial-gradient(circle at 20% 10%, #ffd86b22 0%, transparent 40%),
+      radial-gradient(circle at 80% 60%, #ff7fb633 0%, transparent 50%),
+      linear-gradient(180deg,#2a1450 0%, #5b3a8e 30%, #b990e0 70%, #f7eaff 100%);
+    color:#3a205c;
+    min-height:100vh;
+    position:relative;
+    cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path fill='%23ff7fb6' stroke='%23c2185b' stroke-width='1' d='M12 21s-7-4.5-9.5-9C.5 8 3 4 6.5 4c2 0 3.5 1 5.5 3 2-2 3.5-3 5.5-3 3.5 0 6 4 4 8-2.5 4.5-9.5 9-9.5 9z'/></svg>") 12 12, auto;
+  }
+  ::selection{background:var(--gold-2);color:var(--purple-night)}
+
+  /* ==== FLOATING LANTERNS BACKGROUND ==== */
+  .lanterns{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+  .lantern{
+    position:absolute;width:14px;height:18px;border-radius:50% 50% 40% 40%;
+    background:radial-gradient(circle at 50% 40%, #fff7c2, #ffb84d 60%, #c2790a);
+    box-shadow:0 0 18px 6px #ffd86b88, 0 0 40px 14px #ffb84d33;
+    animation:float linear infinite;
+  }
+  @keyframes float{
+    0%{transform:translateY(110vh) translateX(0) scale(.8);opacity:0}
+    10%{opacity:1}
+    90%{opacity:1}
+    100%{transform:translateY(-15vh) translateX(40px) scale(1.1);opacity:0}
+  }
+
+  /* ==== HEADER / HERO ==== */
+  header{
+    position:relative;z-index:2;
+    text-align:center;padding:80px 20px 40px;
+  }
+  .crown{
+    font-size:3rem;display:inline-block;
+    filter:drop-shadow(0 0 20px #ffd86b);
+    animation:sparkle 3s ease-in-out infinite;
+  }
+  @keyframes sparkle{
+    0%,100%{transform:scale(1) rotate(-2deg);filter:drop-shadow(0 0 10px #ffd86b)}
+    50%{transform:scale(1.1) rotate(2deg);filter:drop-shadow(0 0 25px #fff4b0)}
+  }
+  h1.title{
+    font-family:'Cinzel Decorative',serif;
+    font-size:clamp(2.2rem,6vw,4.5rem);
+    background:linear-gradient(180deg,#fff4b0 0%, #f5d24a 50%, #c79a1f 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:0 4px 30px rgba(255,200,40,.35);
+    margin:10px 0;line-height:1.1;
+    letter-spacing:.04em;
+  }
+  .subtitle{
+    font-family:'Dancing Script',cursive;
+    color:#fff;font-size:clamp(1.3rem,3vw,2rem);
+    text-shadow:0 2px 8px #2a145099;
+  }
+  .date-badge{
+    display:inline-block;margin-top:14px;padding:10px 26px;
+    background:linear-gradient(135deg,#fff4b0,#f5d24a);
+    color:#5b3a8e;font-weight:700;font-size:1.05rem;
+    border-radius:999px;letter-spacing:.15em;
+    box-shadow:0 8px 30px #f5d24a55, inset 0 -3px 0 #c79a1f55;
+    border:2px solid #fff8d2;
+  }
+
+  /* ==== RAPUNZEL CHARACTER ==== */
+  .rapunzel-stage{
+    position:relative;z-index:2;
+    display:flex;justify-content:center;
+    padding:40px 20px 60px;
+    min-height:360px;
+  }
+  .hero-photo{
+    position:relative;z-index:3;
+    width:280px;aspect-ratio:3/4;
+    transform:rotate(-1deg);
+  }
+  .hero-photo:hover{transform:rotate(0deg) translateY(-6px) scale(1.03)}
+  .tower{
+    position:absolute;bottom:0;left:50%;transform:translateX(-50%);
+    width:140px;height:240px;
+    background:linear-gradient(180deg, #b990e0, #5b3a8e);
+    border-radius:50% 50% 12px 12px / 30px 30px 12px 12px;
+    box-shadow:0 0 40px #5b3a8e88;
+    opacity:.55;z-index:1;
+  }
+  .tower::before{
+    content:'';position:absolute;top:30px;left:50%;transform:translateX(-50%);
+    width:30px;height:50px;background:#2a1450;border-radius:50% 50% 6px 6px;
+  }
+  .rapunzel{
+    position:relative;z-index:2;width:220px;
+    animation:floaty 6s ease-in-out infinite;
+  }
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+  /* ==== BRAID FLOWING THROUGH PAGE ==== */
+  .braid-track{
+    position:absolute;top:0;left:50%;width:300px;height:100%;
+    transform:translateX(-50%);
+    pointer-events:none;z-index:1;
+  }
+  .braid-track svg{width:100%;height:100%}
+
+  /* ==== SECTIONS ==== */
+  main{position:relative;z-index:2;padding:40px 20px;max-width:1100px;margin:0 auto}
+  .section-title{
+    text-align:center;font-family:'Cinzel Decorative',serif;
+    color:#fff;font-size:clamp(1.6rem,3.5vw,2.5rem);
+    margin:40px 0 30px;
+    text-shadow:0 4px 20px #2a145099;
+  }
+  .section-title .ornament{color:var(--gold-2)}
+
+  /* ==== PHOTO GRID ==== */
+  .photo-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;padding:20px 0;
+  }
+  .photo-card{
+    position:relative;aspect-ratio:3/4;border-radius:18px;
+    background:linear-gradient(135deg,#fff,#fbe9ff);
+    box-shadow:
+      0 10px 40px #2a145055,
+      0 0 0 6px #fff,
+      0 0 0 8px #f5d24a;
+    overflow:hidden;
+    transition:transform .4s cubic-bezier(.2,.9,.3,1.4), box-shadow .4s;
+  }
+  .photo-card:hover{
+    transform:translateY(-8px) rotate(-1.2deg) scale(1.03);
+    box-shadow:0 18px 50px #2a145099, 0 0 0 6px #fff, 0 0 0 8px #ffd86b;
+  }
+  .photo-card input[type=file]{display:none}
+  .photo-card .placeholder{
+    position:absolute;inset:0;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:10px;
+    color:#9b6fc7;text-align:center;padding:20px;
+    background:repeating-linear-gradient(45deg,#fbe9ff,#fbe9ff 10px,#f3dafa 10px,#f3dafa 20px);
+  }
+  .photo-card .placeholder .icon{font-size:3rem}
+  .photo-card .placeholder small{
+    font-family:'Dancing Script',cursive;font-size:1.3rem;color:#5b3a8e;
+    background:linear-gradient(135deg, rgba(255,244,176,.55), rgba(245,210,74,.45));
+    padding:4px 14px;border-radius:999px;
+    border:1px solid rgba(245,210,74,.5);
+    box-shadow:0 2px 8px rgba(199,154,31,.18);
+    backdrop-filter:blur(2px);
+  }
+  .photo-card img{width:100%;height:100%;object-fit:cover;display:block}
+  .photo-card .frame-corner{
+    position:absolute;width:30px;height:30px;border:3px solid var(--gold-2);
+    pointer-events:none;
+  }
+  .photo-card .tl{top:8px;left:8px;border-right:0;border-bottom:0;border-radius:8px 0 0 0}
+  .photo-card .tr{top:8px;right:8px;border-left:0;border-bottom:0;border-radius:0 8px 0 0}
+  .photo-card .bl{bottom:8px;left:8px;border-right:0;border-top:0;border-radius:0 0 0 8px}
+  .photo-card .br{bottom:8px;right:8px;border-left:0;border-top:0;border-radius:0 0 8px 0}
+
+  /* ==== MESSAGES ==== */
+  .messages{display:flex;flex-direction:column;gap:60px;margin-top:30px;position:relative}
+  .msg-card{
+    position:relative;max-width:520px;padding:30px 34px;
+    background:linear-gradient(160deg, #fff8e1 0%, #fff 60%, #fbe9ff 100%);
+    border-radius:20px;border:2px solid #f5d24a;
+    box-shadow:0 14px 40px #2a145044, inset 0 0 0 4px #fff;
+    font-family:'Dancing Script',cursive;font-size:1.4rem;color:#5b3a8e;
+    line-height:1.5;
+  }
+  .msg-card.left{align-self:flex-start;transform:rotate(-1.5deg)}
+  .msg-card.right{align-self:flex-end;transform:rotate(1.5deg)}
+  .msg-card::before{
+    content:'';position:absolute;width:34px;height:34px;
+    background:radial-gradient(circle,#ffd86b,#c79a1f);
+    border-radius:50%;top:-16px;left:50%;transform:translateX(-50%);
+    box-shadow:0 0 18px #ffd86b;
+  }
+  .msg-card::after{
+    content:'❀';position:absolute;top:-26px;left:50%;transform:translateX(-50%);
+    color:#fff;font-size:1.1rem;z-index:2;
+  }
+  .msg-card h3{
+    font-family:'Cinzel Decorative',serif;font-size:1rem;
+    color:#5b3a8e;margin-bottom:14px;letter-spacing:.08em;
+    display:inline-block;padding:6px 16px;border-radius:999px;
+    background:linear-gradient(135deg, rgba(255,244,176,.7), rgba(245,210,74,.5));
+    border:1px solid rgba(245,210,74,.6);
+    box-shadow:0 3px 10px rgba(199,154,31,.2);
+  }
+  .msg-card .editable{outline:none}
+  .msg-card .editable:focus{background:#fff7d655;border-radius:6px}
+
+  /* ==== MUSIC PLAYER (removido) ==== */
+
+  /* ==== FOOTER ==== */
+  footer{
+    text-align:center;padding:60px 20px 280px;color:#fff4b0;
+    font-family:'Dancing Script',cursive;font-size:1.4rem;position:relative;z-index:2;
+  }
+  footer .heart{color:#ff3b6b;display:inline-block;animation:pulse 1.5s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+
+  /* ==== CLICK HEARTS ==== */
+  .click-heart{
+    position:fixed;pointer-events:none;font-size:28px;z-index:9999;
+    animation:rise 1.6s ease-out forwards;
+    user-select:none;
+  }
+  @keyframes rise{
+    0%{transform:translate(-50%,-50%) scale(.4);opacity:0}
+    20%{transform:translate(-50%,-70%) scale(1.2);opacity:1}
+    100%{transform:translate(-50%,-220%) scale(.7);opacity:0}
+  }
+
+  /* ==== SPARKLES ==== */
+  .sparkle{
+    position:absolute;width:6px;height:6px;background:#fff;border-radius:50%;
+    box-shadow:0 0 12px 4px #fff4b0;
+    animation:twinkle 2.5s ease-in-out infinite;
+  }
+  @keyframes twinkle{
+    0%,100%{opacity:.2;transform:scale(.6)}
+    50%{opacity:1;transform:scale(1.4)}
+  }
+
+  @media (max-width:600px){
+    .msg-card{font-size:1.2rem;padding:24px 22px}
+    .rapunzel{width:170px}
+    .tower{width:110px;height:200px}
+  }
+
+  /* ==== EXTRA DECOR ==== */
+  /* Wisteria garlands hanging from top corners */
+  .garland{position:fixed;top:0;width:240px;height:340px;pointer-events:none;z-index:1;opacity:.95}
+  .garland.left{left:0}
+  .garland.right{right:0;transform:scaleX(-1)}
+
+  /* Corona sun emblem divider */
+  .sun-divider{
+    display:flex;align-items:center;justify-content:center;gap:18px;margin:60px 0 10px;
+    position:relative;z-index:2;
+  }
+  .sun-divider .line{
+    flex:0 1 200px;height:2px;
+    background:linear-gradient(90deg, transparent, #f5d24a, transparent);
+  }
+  .sun-emblem{
+    width:64px;height:64px;filter:drop-shadow(0 0 12px #ffd86b);
+    animation:spin 28s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* Pascal chameleon — fixed bottom corner */
+  .pascal{
+    position:fixed;bottom:10px;left:10px;width:90px;z-index:9;
+    animation:pascalBob 4s ease-in-out infinite;
+    filter:drop-shadow(0 6px 12px #2a145066);
+    pointer-events:none;
+  }
+  @keyframes pascalBob{
+    0%,100%{transform:translateY(0) rotate(-3deg)}
+    50%{transform:translateY(-8px) rotate(3deg)}
+  }
+
+  /* Frying pan icon floating */
+  .pan{
+    position:fixed;top:120px;right:30px;width:70px;z-index:3;
+    animation:panSwing 5s ease-in-out infinite;
+    filter:drop-shadow(0 8px 14px #2a145055);
+  }
+  @keyframes panSwing{
+    0%,100%{transform:rotate(-15deg)}
+    50%{transform:rotate(15deg)}
+  }
+
+  /* Castle silhouette behind footer */
+  .castle{
+    position:absolute;bottom:0;left:0;width:100%;height:260px;
+    pointer-events:none;z-index:1;opacity:.85;
+  }
+
+  /* Magical golden flower */
+  .magic-flower{
+    width:120px;height:120px;display:block;margin:30px auto;
+    animation:flowerGlow 3s ease-in-out infinite;
+  }
+  @keyframes flowerGlow{
+    0%,100%{filter:drop-shadow(0 0 20px #ffd86b) drop-shadow(0 0 40px #ff7fb6aa);transform:scale(1)}
+    50%{filter:drop-shadow(0 0 35px #fff4b0) drop-shadow(0 0 60px #ffd86b);transform:scale(1.05)}
+  }
+
+  /* Falling petals */
+  .petal{
+    position:fixed;width:14px;height:14px;border-radius:50% 0;
+    background:radial-gradient(circle,#ffd1e8,#ff7fb6);
+    pointer-events:none;z-index:2;opacity:.85;
+    animation:petalFall linear infinite;
+  }
+  @keyframes petalFall{
+    0%{transform:translateY(-10vh) rotate(0)}
+    100%{transform:translateY(110vh) rotate(720deg)}
+  }
+
+  /* Ornate frames inside main */
+  .ornate-frame{
+    position:relative;padding:50px 30px;margin:30px 0;
+    border-radius:30px;
+    background:
+      radial-gradient(circle at top left, #fff4b022, transparent 30%),
+      radial-gradient(circle at bottom right, #ff7fb622, transparent 30%),
+      linear-gradient(180deg, rgba(255,255,255,.08), rgba(91,58,142,.08));
+    border:2px dashed #f5d24a99;
+    box-shadow:0 0 0 6px rgba(245,210,74,.15), inset 0 0 60px rgba(255,244,176,.08);
+  }
+  .ornate-frame::before, .ornate-frame::after{
+    content:'';position:absolute;width:60px;height:60px;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'><g fill='none' stroke='%23f5d24a' stroke-width='2'><path d='M2,30 Q2,2 30,2'/><circle cx='30' cy='2' r='4' fill='%23ff7fb6' stroke='none'/><circle cx='2' cy='30' r='4' fill='%23ff7fb6' stroke='none'/><path d='M10,10 q10,5 20,0' /></g></svg>");
+    background-repeat:no-repeat;background-size:contain;
+  }
+  .ornate-frame::before{top:-10px;left:-10px}
+  .ornate-frame::after{bottom:-10px;right:-10px;transform:rotate(180deg)}
+
+  /* Ribbon banners */
+  .ribbon{
+    display:inline-block;padding:8px 30px;position:relative;
+    background:linear-gradient(135deg,#b990e0,#5b3a8e);
+    color:#fff4b0;font-family:'Cinzel Decorative',serif;letter-spacing:.15em;
+    box-shadow:0 6px 18px #2a145066;
+    margin:10px 0;
+  }
+  .ribbon::before,.ribbon::after{
+    content:'';position:absolute;top:0;width:0;height:0;
+    border:18px solid transparent;
+  }
+  .ribbon::before{left:-30px;border-right-color:#5b3a8e;border-left:0}
+  .ribbon::after{right:-30px;border-left-color:#5b3a8e;border-right:0}
+
+  /* Quote/scroll for lyrics */
+  .scroll-quote{
+    max-width:560px;margin:30px auto;padding:30px 40px;text-align:center;
+    background:linear-gradient(180deg,#fff8e1,#fff4b0);
+    border:2px solid #c79a1f;
+    border-radius:14px;position:relative;
+    font-family:'Dancing Script',cursive;font-size:1.4rem;color:#5b3a8e;
+    box-shadow:0 12px 36px #2a145055;
+    line-height:1.4;
+  }
+  .scroll-quote::before, .scroll-quote::after{
+    content:'';position:absolute;left:0;right:0;height:18px;
+    background:repeating-linear-gradient(90deg,#c79a1f,#c79a1f 6px,#fff4b0 6px,#fff4b0 12px);
+  }
+  .scroll-quote::before{top:-2px;border-radius:14px 14px 0 0}
+  .scroll-quote::after{bottom:-2px;border-radius:0 0 14px 14px}
+
+  /* Photo card flower badge */
+  .photo-card .flower-badge{
+    position:absolute;top:-14px;right:-14px;width:42px;height:42px;z-index:5;
+    filter:drop-shadow(0 4px 8px #2a145066);
+    animation:floaty 5s ease-in-out infinite;
+  }
+
+  /* Cursor trail star */
+  .trail{
+    position:fixed;width:10px;height:10px;border-radius:50%;
+    background:radial-gradient(circle,#fff,#ffd86b);
+    box-shadow:0 0 10px #ffd86b;
+    pointer-events:none;z-index:9998;
+    animation:trailFade .9s ease-out forwards;
+  }
+  @keyframes trailFade{
+    0%{opacity:1;transform:translate(-50%,-50%) scale(1)}
+    100%{opacity:0;transform:translate(-50%,-50%) scale(.2)}
+  }
+
+  /* Countdown */
+  .countdown{
+    display:flex;justify-content:center;gap:14px;margin:22px auto;
+    flex-wrap:wrap;
+  }
+  .countdown .unit{
+    background:linear-gradient(180deg,#fff,#fbe9ff);
+    border:2px solid #f5d24a;border-radius:14px;
+    padding:10px 16px;min-width:80px;text-align:center;
+    box-shadow:0 6px 16px #2a145044;
+  }
+  .countdown .unit b{
+    display:block;font-family:'Cinzel Decorative',serif;font-size:1.6rem;color:#5b3a8e;
+  }
+  .countdown .unit span{
+    font-size:.75rem;color:#5b3a8e;letter-spacing:.1em;text-transform:uppercase;
+    display:inline-block;margin-top:4px;padding:2px 10px;border-radius:999px;
+    background:linear-gradient(135deg, rgba(255,244,176,.7), rgba(245,210,74,.5));
+    border:1px solid rgba(245,210,74,.55);
+  }
+
+  /* Cute caption with transparent gold background */
+  .cute-caption{
+    display:inline-block;margin:18px auto 0;padding:10px 26px;
+    font-family:'Dancing Script',cursive;font-size:1.35rem;color:#5b3a8e;
+    background:linear-gradient(135deg, rgba(255,244,176,.55), rgba(245,210,74,.4));
+    border:1.5px solid rgba(245,210,74,.55);
+    border-radius:999px;
+    box-shadow:0 6px 18px rgba(199,154,31,.25), inset 0 0 12px rgba(255,255,255,.4);
+    backdrop-filter:blur(3px);
+    text-shadow:0 1px 2px rgba(255,255,255,.6);
+  }
+
+  /* Hero title decorations */
+  header::before, header::after{
+    content:'';position:absolute;width:140px;height:140px;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='%23f5d24a' opacity='.6'><circle cx='50' cy='50' r='8'/><g><circle cx='50' cy='20' r='5'/><circle cx='50' cy='80' r='5'/><circle cx='20' cy='50' r='5'/><circle cx='80' cy='50' r='5'/><circle cx='30' cy='30' r='4'/><circle cx='70' cy='30' r='4'/><circle cx='30' cy='70' r='4'/><circle cx='70' cy='70' r='4'/></g></g></svg>");
+    background-size:contain;background-repeat:no-repeat;
+    animation:spin 40s linear infinite;
+    pointer-events:none;opacity:.4;
+  }
+  header::before{top:30px;left:5%}
+  header::after{top:30px;right:5%;animation-direction:reverse}
+</style>
+</head>
+<body>
+
+<!-- LANTERNS -->
+<div class="lanterns" id="lanterns"></div>
+
+<!-- WISTERIA GARLANDS -->
+<svg class="garland left" viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="wist" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e2c6f5"/>
+      <stop offset="100%" stop-color="#7a4fbf"/>
+    </radialGradient>
+  </defs>
+  <path d="M0,0 Q60,60 30,140 Q10,220 60,320" stroke="#3a5c2a" stroke-width="4" fill="none"/>
+  <path d="M40,20 Q90,40 80,120 Q70,200 110,300" stroke="#3a5c2a" stroke-width="3" fill="none"/>
+  <g fill="url(#wist)">
+    <circle cx="10" cy="20" r="9"/><circle cx="25" cy="35" r="7"/><circle cx="18" cy="55" r="10"/>
+    <circle cx="35" cy="75" r="8"/><circle cx="22" cy="100" r="11"/><circle cx="40" cy="125" r="9"/>
+    <circle cx="28" cy="150" r="10"/><circle cx="45" cy="175" r="8"/><circle cx="32" cy="200" r="11"/>
+    <circle cx="50" cy="225" r="9"/><circle cx="35" cy="250" r="10"/><circle cx="55" cy="275" r="8"/>
+    <circle cx="42" cy="305" r="11"/>
+    <circle cx="70" cy="50" r="7"/><circle cx="85" cy="80" r="9"/><circle cx="78" cy="115" r="8"/>
+    <circle cx="92" cy="150" r="10"/><circle cx="80" cy="185" r="7"/><circle cx="100" cy="220" r="9"/>
+    <circle cx="88" cy="255" r="8"/><circle cx="115" cy="290" r="10"/>
+  </g>
+  <g fill="#5a8a3a" opacity=".85">
+    <ellipse cx="15" cy="40" rx="6" ry="3" transform="rotate(-30 15 40)"/>
+    <ellipse cx="38" cy="90" rx="6" ry="3" transform="rotate(20 38 90)"/>
+    <ellipse cx="50" cy="160" rx="6" ry="3" transform="rotate(-25 50 160)"/>
+    <ellipse cx="75" cy="200" rx="6" ry="3" transform="rotate(15 75 200)"/>
+  </g>
+</svg>
+<svg class="garland right" viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <path d="M0,0 Q60,60 30,140 Q10,220 60,320" stroke="#3a5c2a" stroke-width="4" fill="none"/>
+  <path d="M40,20 Q90,40 80,120 Q70,200 110,300" stroke="#3a5c2a" stroke-width="3" fill="none"/>
+  <g fill="url(#wist)">
+    <circle cx="10" cy="20" r="9"/><circle cx="25" cy="35" r="7"/><circle cx="18" cy="55" r="10"/>
+    <circle cx="35" cy="75" r="8"/><circle cx="22" cy="100" r="11"/><circle cx="40" cy="125" r="9"/>
+    <circle cx="28" cy="150" r="10"/><circle cx="45" cy="175" r="8"/><circle cx="32" cy="200" r="11"/>
+    <circle cx="50" cy="225" r="9"/><circle cx="35" cy="250" r="10"/><circle cx="55" cy="275" r="8"/>
+    <circle cx="42" cy="305" r="11"/>
+    <circle cx="70" cy="50" r="7"/><circle cx="85" cy="80" r="9"/><circle cx="78" cy="115" r="8"/>
+    <circle cx="92" cy="150" r="10"/><circle cx="80" cy="185" r="7"/><circle cx="100" cy="220" r="9"/>
+    <circle cx="88" cy="255" r="8"/><circle cx="115" cy="290" r="10"/>
+  </g>
+</svg>
+
+<!-- PASCAL THE CHAMELEON -->
+<svg class="pascal" viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg" aria-label="Pascal">
+  <defs>
+    <linearGradient id="pasG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8fd672"/>
+      <stop offset="100%" stop-color="#3a8a3a"/>
+    </linearGradient>
+  </defs>
+  <!-- tail curl -->
+  <path d="M85,55 Q105,40 110,60 Q115,80 95,80" stroke="url(#pasG)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- body -->
+  <ellipse cx="55" cy="60" rx="38" ry="22" fill="url(#pasG)"/>
+  <!-- legs -->
+  <path d="M30,75 q-4,10 -10,8 M70,78 q4,10 10,5" stroke="#3a8a3a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- back spikes -->
+  <path d="M25,45 l3,-7 l3,7 M40,40 l3,-8 l3,8 M55,38 l3,-9 l3,9 M70,40 l3,-8 l3,8" fill="#3a8a3a"/>
+  <!-- head -->
+  <circle cx="22" cy="55" r="18" fill="url(#pasG)"/>
+  <!-- eye -->
+  <circle cx="14" cy="48" r="8" fill="#fff"/>
+  <circle cx="13" cy="48" r="4" fill="#222"/>
+  <circle cx="12" cy="47" r="1.5" fill="#fff"/>
+  <!-- smile -->
+  <path d="M8,62 q6,4 14,2" stroke="#1f4a1f" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- cheek blush -->
+  <circle cx="20" cy="63" r="3" fill="#ff7fb6" opacity=".7"/>
+</svg>
+
+<!-- FRYING PAN -->
+<svg class="pan" viewBox="0 0 100 60" xmlns="http://www.w3.org/2000/svg" aria-label="Frying pan">
+  <defs>
+    <radialGradient id="panG" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#888"/>
+      <stop offset="100%" stop-color="#222"/>
+    </radialGradient>
+  </defs>
+  <rect x="55" y="22" width="42" height="10" rx="4" fill="#5b3a1f"/>
+  <rect x="55" y="22" width="42" height="3" fill="#8b5a2b"/>
+  <ellipse cx="32" cy="27" rx="30" ry="22" fill="url(#panG)"/>
+  <ellipse cx="32" cy="22" rx="24" ry="14" fill="#444"/>
+  <ellipse cx="26" cy="18" rx="8" ry="3" fill="#888" opacity=".6"/>
+</svg>
+
+<!-- LONG GOLDEN BRAID FLOWING DOWN THE PAGE -->
+<div class="braid-track" id="braidTrack" aria-hidden="true">
+  <svg viewBox="0 0 300 4000" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#c79a1f"/>
+        <stop offset="40%" stop-color="#fff4b0"/>
+        <stop offset="60%" stop-color="#f5d24a"/>
+        <stop offset="100%" stop-color="#c79a1f"/>
+      </linearGradient>
+      <linearGradient id="goldShine" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#ffffff00"/>
+        <stop offset="50%" stop-color="#ffffffcc"/>
+        <stop offset="100%" stop-color="#ffffff00"/>
+      </linearGradient>
+      <filter id="glow">
+        <feGaussianBlur stdDeviation="6" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+
+    <!-- Main braid path (wavy down) -->
+    <path id="braidPath"
+      d="M150,0
+         C 60,200 240,400 150,600
+         C 60,800 240,1000 150,1200
+         C 60,1400 240,1600 150,1800
+         C 60,2000 240,2200 150,2400
+         C 60,2600 240,2800 150,3000
+         C 60,3200 240,3400 150,3600
+         C 100,3800 200,3900 150,4000"
+      stroke="url(#goldGrad)" stroke-width="46" fill="none" stroke-linecap="round" filter="url(#glow)"/>
+
+    <!-- Highlight stripe -->
+    <path
+      d="M150,0
+         C 60,200 240,400 150,600
+         C 60,800 240,1000 150,1200
+         C 60,1400 240,1600 150,1800
+         C 60,2000 240,2200 150,2400
+         C 60,2600 240,2800 150,3000
+         C 60,3200 240,3400 150,3600
+         C 100,3800 200,3900 150,4000"
+      stroke="url(#goldShine)" stroke-width="14" fill="none" stroke-linecap="round" opacity=".8"/>
+
+    <!-- Braid weave (small diagonal lines along path) -->
+    <g id="braidWeave"></g>
+
+    <!-- Flower hair clips -->
+    <g id="braidFlowers"></g>
+  </svg>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="crown">✦</div>
+  <div class="subtitle">Feliz</div>
+  <h1 class="title">16 Anos<br>Maria Eduarda</h1>
+  <div class="subtitle">30 de Junho ✦ 2026</div>
+  <div style="margin-top:18px"><span class="date-badge">SWEET SIXTEEN ✦ DOCES 16</span></div>
+
+  <!-- Countdown -->
+  <div class="countdown" id="countdown">
+    <div class="unit"><b id="cd-d">--</b><span>dias</span></div>
+    <div class="unit"><b id="cd-h">--</b><span>horas</span></div>
+    <div class="unit"><b id="cd-m">--</b><span>min</span></div>
+    <div class="unit"><b id="cd-s">--</b><span>seg</span></div>
+  </div>
+  <div class="cute-caption">✨ Aproveite cada hora do seu aniversário, princesa! ✨</div>
+
+  <!-- Magic golden flower -->
+  <svg class="magic-flower" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="Flor mágica">
+    <defs>
+      <radialGradient id="petalG" cx="50%" cy="40%" r="60%">
+        <stop offset="0%" stop-color="#fffbe6"/>
+        <stop offset="60%" stop-color="#ffd86b"/>
+        <stop offset="100%" stop-color="#c79a1f"/>
+      </radialGradient>
+      <radialGradient id="centerG" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ff7fb6"/>
+        <stop offset="100%" stop-color="#c2185b"/>
+      </radialGradient>
+    </defs>
+    <g transform="translate(60,60)">
+      <g id="petals">
+        <ellipse cx="0" cy="-35" rx="14" ry="30" fill="url(#petalG)"/>
+        <ellipse cx="0" cy="-35" rx="14" ry="30" fill="url(#petalG)" transform="rotate(45)"/>
+        <ellipse cx="0" cy="-35" rx="14" ry="30" fill="url(#petalG)" transform="rotate(90)"/>
+        <ellipse cx="0" cy="-35" rx="14" ry="30" fill="url(#petalG)" transform="rotate(135)"/>
+        <ellipse cx="0" cy="-35" rx="14" ry="30" fill="url(#petalG)" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-35" rx="14" ry="30" fill="url(#petalG)" transform="rotate(225)"/>
+        <ellipse cx="0" cy="-35" rx="14" ry="30" fill="url(#petalG)" transform="rotate(270)"/>
+        <ellipse cx="0" cy="-35" rx="14" ry="30" fill="url(#petalG)" transform="rotate(315)"/>
+      </g>
+      <circle r="14" fill="url(#centerG)"/>
+      <circle r="6" fill="#fff4b0"/>
+    </g>
+  </svg>
+</header>
+
+<!-- HERO PHOTO (no lugar da Rapunzel) -->
+<div class="rapunzel-stage">
+  <div class="tower"></div>
+  <div class="hero-photo photo-card" id="heroPhoto">
+    <img src="principal.jpg.jpg" alt="Foto principal">
+    <span class="frame-corner tl"></span>
+    <span class="frame-corner tr"></span>
+    <span class="frame-corner bl"></span>
+    <span class="frame-corner br"></span>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main>
+
+  <!-- Corona sun divider -->
+  <div class="sun-divider">
+    <div class="line"></div>
+    <svg class="sun-emblem" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="sunG" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fff4b0"/>
+          <stop offset="100%" stop-color="#c79a1f"/>
+        </radialGradient>
+      </defs>
+      <g transform="translate(50,50)">
+        <g fill="url(#sunG)">
+          <path d="M0,-46 L4,-18 L-4,-18 Z"/>
+          <path d="M0,46 L4,18 L-4,18 Z"/>
+          <path d="M-46,0 L-18,4 L-18,-4 Z"/>
+          <path d="M46,0 L18,4 L18,-4 Z"/>
+          <path d="M-32,-32 L-12,-12 L-4,-20 Z" transform="rotate(0)"/>
+          <path d="M32,-32 L12,-12 L4,-20 Z"/>
+          <path d="M-32,32 L-12,12 L-4,20 Z"/>
+          <path d="M32,32 L12,12 L4,20 Z"/>
+        </g>
+        <circle r="16" fill="url(#sunG)" stroke="#c79a1f" stroke-width="2"/>
+        <circle r="6" fill="#fff8d2"/>
+      </g>
+    </svg>
+    <div class="line"></div>
+  </div>
+
+  <div style="text-align:center"><span class="ribbon">A Princesa da Torre</span></div>
+  <div class="scroll-quote">
+    "Flor reluzente, flor com vigor… faça brilhar o seu esplendor."<br>
+    <small style="font-family:'Cinzel Decorative',serif;font-size:.85rem;color:#c79a1f;letter-spacing:.15em">— ENCANTAMENTO DA FLOR DOURADA</small>
+  </div>
+
+  <!-- PHOTOS -->
+  <h2 class="section-title"><span class="ornament">✦</span> Momentos Mágicos <span class="ornament">✦</span></h2>
+  <div class="ornate-frame">
+    <div class="photo-grid" id="photoGrid">
+      <!-- Edite os src abaixo no VS Code. Coloque suas fotos em output/fotos/ -->
+      <div class="photo-card">
+        <img src="foto1.jpg.jpg" alt="Foto 1">
+        <span class="frame-corner tl"></span><span class="frame-corner tr"></span>
+        <span class="frame-corner bl"></span><span class="frame-corner br"></span>
+        <svg class="flower-badge" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(20,20)">
+            <circle cx="0" cy="-10" r="6" fill="#ff7fb6"/><circle cx="10" cy="0" r="6" fill="#ff7fb6"/>
+            <circle cx="0" cy="10" r="6" fill="#ff7fb6"/><circle cx="-10" cy="0" r="6" fill="#ff7fb6"/>
+            <circle cx="7" cy="-7" r="5" fill="#ffb6c1"/><circle cx="-7" cy="-7" r="5" fill="#ffb6c1"/>
+            <circle cx="7" cy="7" r="5" fill="#ffb6c1"/><circle cx="-7" cy="7" r="5" fill="#ffb6c1"/>
+            <circle r="5" fill="#ffd86b"/>
+          </g>
+        </svg>
+      </div>
+      <div class="photo-card">
+        <img src="foto2.jpg.jpg" alt="Foto 2">
+        <span class="frame-corner tl"></span><span class="frame-corner tr"></span>
+        <span class="frame-corner bl"></span><span class="frame-corner br"></span>
+        <svg class="flower-badge" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(20,20)">
+            <circle cx="0" cy="-10" r="6" fill="#ff7fb6"/><circle cx="10" cy="0" r="6" fill="#ff7fb6"/>
+            <circle cx="0" cy="10" r="6" fill="#ff7fb6"/><circle cx="-10" cy="0" r="6" fill="#ff7fb6"/>
+            <circle cx="7" cy="-7" r="5" fill="#ffb6c1"/><circle cx="-7" cy="-7" r="5" fill="#ffb6c1"/>
+            <circle cx="7" cy="7" r="5" fill="#ffb6c1"/><circle cx="-7" cy="7" r="5" fill="#ffb6c1"/>
+            <circle r="5" fill="#ffd86b"/>
+          </g>
+        </svg>
+      </div>
+      <div class="photo-card">
+        <img src="foto3.jpg.jpg" alt="Foto 3">
+        <span class="frame-corner tl"></span><span class="frame-corner tr"></span>
+        <span class="frame-corner bl"></span><span class="frame-corner br"></span>
+        <svg class="flower-badge" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(20,20)">
+            <circle cx="0" cy="-10" r="6" fill="#ff7fb6"/><circle cx="10" cy="0" r="6" fill="#ff7fb6"/>
+            <circle cx="0" cy="10" r="6" fill="#ff7fb6"/><circle cx="-10" cy="0" r="6" fill="#ff7fb6"/>
+            <circle cx="7" cy="-7" r="5" fill="#ffb6c1"/><circle cx="-7" cy="-7" r="5" fill="#ffb6c1"/>
+            <circle cx="7" cy="7" r="5" fill="#ffb6c1"/><circle cx="-7" cy="7" r="5" fill="#ffb6c1"/>
+            <circle r="5" fill="#ffd86b"/>
+          </g>
+        </svg>
+      </div>
+      <div class="photo-card">
+        <img src="foto5.jpeg" alt="Foto 4">
+        <span class="frame-corner tl"></span><span class="frame-corner tr"></span>
+        <span class="frame-corner bl"></span><span class="frame-corner br"></span>
+        <svg class="flower-badge" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(20,20)">
+            <circle cx="0" cy="-10" r="6" fill="#ff7fb6"/><circle cx="10" cy="0" r="6" fill="#ff7fb6"/>
+            <circle cx="0" cy="10" r="6" fill="#ff7fb6"/><circle cx="-10" cy="0" r="6" fill="#ff7fb6"/>
+            <circle cx="7" cy="-7" r="5" fill="#ffb6c1"/><circle cx="-7" cy="-7" r="5" fill="#ffb6c1"/>
+            <circle cx="7" cy="7" r="5" fill="#ffb6c1"/><circle cx="-7" cy="7" r="5" fill="#ffb6c1"/>
+            <circle r="5" fill="#ffd86b"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Corona sun divider -->
+  <div class="sun-divider">
+    <div class="line"></div>
+    <svg class="sun-emblem" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <use href="#sunG"/>
+      <g transform="translate(50,50)">
+        <g fill="url(#sunG)">
+          <path d="M0,-46 L4,-18 L-4,-18 Z"/>
+          <path d="M0,46 L4,18 L-4,18 Z"/>
+          <path d="M-46,0 L-18,4 L-18,-4 Z"/>
+          <path d="M46,0 L18,4 L18,-4 Z"/>
+          <path d="M-32,-32 L-12,-12 L-4,-20 Z"/>
+          <path d="M32,-32 L12,-12 L4,-20 Z"/>
+          <path d="M-32,32 L-12,12 L-4,20 Z"/>
+          <path d="M32,32 L12,12 L4,20 Z"/>
+        </g>
+        <circle r="16" fill="url(#sunG)" stroke="#c79a1f" stroke-width="2"/>
+        <circle r="6" fill="#fff8d2"/>
+      </g>
+    </svg>
+    <div class="line"></div>
+  </div>
+
+  <!-- MESSAGES -->
+  <h2 class="section-title"><span class="ornament">❀</span> Mensagens Especiais <span class="ornament">❀</span></h2>
+  <div style="text-align:center"><span class="ribbon">PALAVRAS DO CORAÇÃO</span></div>
+  <div class="ornate-frame">
+    <div class="messages" id="messagesWrap">
+      <!-- Edite o título e o texto de cada mensagem aqui no VS Code -->
+      <div class="msg-card left">
+        <h3>PARA A ANIVERSARIANTE</h3>
+        <div>Feliz aniversário, minha princesa!! Espero que você aproveite muito o seu dia. Sinto sua falta todos os dias e fico muito feliz em saber que você está bem, cercada de pessoas legais que te amam e cuidam de você.
+Acredito que essas pessoas estejam fazendo o que eu sempre fiz: cuidar de você. Mas, por favor, não se esqueça de mim. Eu te amo demais e estou cada dia mais orgulhosa da pessoa que você está se tornando.
+Beijão, Marizoca. 💕 por: Portela</div>
+      </div>
+      <div class="msg-card right">
+        <h3>EU DESEJO</h3>
+        <div>Feliz aniversário, Santanaa!! Você é uma pessoa incrível que tive o privilégio de conhecer. Sei que ocorreu algumas coisas que afastaram a gente mas quero que você saiba que sempre irei torcer por ti e que estou aqui para o que você precisar, pode contar comigo sempre, sempre, sempre. Mesmo que tenhamos seguido caminhos diferentes, nada vai apagar o carinho e a admiração que tenho por vc. Sou muito grata pelas conversas, conselhos, risadas e momentos que tivemos. Você é uma pessoa muito especial e que merece muito ser feliz. Desejo as melhores coisas desse mundo para ti, que esse novo ciclo seja repleto de saúde, felicidade, paz e pessoas que te façam bem. Aproveita muito seu dia, nunca se esqueça que você é especial e que está cercada de amor. Amo você!! saudades 💓 por: Laisa</div>
+      </div>
+      <div class="msg-card left">
+        <h3>DO FUNDO DO MEU CORAÇÃO</h3>
+        <div>feliz dia santanaaaaaa!!! quanto tempo, minha linda. faz muito tempo que a gente n se fala e nem se vê, mas quero que você saiba que ainda sinto sua falta. obrigada por todos aqueles momentos incríveis que a gente tinha enquanto eu desabafa horrores contigo de madrugada KKKKKKKKK 2024 foi um ano marcante, pq eu conheci pessoas incríveis como você.
+peço perdão por todas as nossas desavenças, eu era muito imatura e n tinha noção do mundo.
+te adoro, minha linda
+sinto muito a sua falta, e eu tenho orgulho da mulher incrível que você está se tornando a cada ano 💗 por: clarice</div>
+      </div>
+      <div class="msg-card right">
+        <h3>FELIZ 16 ANOSSS</h3>
+        <div>FELIZ ANIVERSARIOOOOOO MADUUUU. por: Enzo</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Final Corona sun divider -->
+  <div class="sun-divider">
+    <div class="line"></div>
+    <svg class="sun-emblem" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <g transform="translate(50,50)">
+        <g fill="url(#sunG)">
+          <path d="M0,-46 L4,-18 L-4,-18 Z"/>
+          <path d="M0,46 L4,18 L-4,18 Z"/>
+          <path d="M-46,0 L-18,4 L-18,-4 Z"/>
+          <path d="M46,0 L18,4 L18,-4 Z"/>
+          <path d="M-32,-32 L-12,-12 L-4,-20 Z"/>
+          <path d="M32,-32 L12,-12 L4,-20 Z"/>
+          <path d="M-32,32 L-12,12 L-4,20 Z"/>
+          <path d="M32,32 L12,12 L4,20 Z"/>
+        </g>
+        <circle r="16" fill="url(#sunG)" stroke="#c79a1f" stroke-width="2"/>
+        <circle r="6" fill="#fff8d2"/>
+      </g>
+    </svg>
+    <div class="line"></div>
+  </div>
+
+  <div class="scroll-quote">
+    "Eu vejo a luz brilhar, eu vejo a luz brilhar…"<br>
+    <small style="font-family:'Cinzel Decorative',serif;font-size:.85rem;color:#c79a1f;letter-spacing:.15em">— TANGLED · O MELHOR DIA DE TODOS</small>
+  </div>
+
+  <!-- MUSIC removida -->
+
+</main>
+
+<!-- CASTLE SILHOUETTE -->
+<svg class="castle" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cstG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5b3a8e"/>
+      <stop offset="100%" stop-color="#2a1450"/>
+    </linearGradient>
+  </defs>
+  <!-- water reflection -->
+  <ellipse cx="600" cy="260" rx="700" ry="22" fill="#ffd86b22"/>
+  <!-- main castle -->
+  <g fill="url(#cstG)">
+    <rect x="500" y="120" width="200" height="140"/>
+    <polygon points="500,120 600,40 700,120"/>
+    <rect x="430" y="160" width="80" height="100"/>
+    <polygon points="430,160 470,110 510,160"/>
+    <rect x="690" y="160" width="80" height="100"/>
+    <polygon points="690,160 730,110 770,160"/>
+    <rect x="370" y="190" width="60" height="70"/>
+    <polygon points="370,190 400,150 430,190"/>
+    <rect x="770" y="190" width="60" height="70"/>
+    <polygon points="770,190 800,150 830,190"/>
+    <!-- side towers -->
+    <rect x="200" y="210" width="50" height="50"/>
+    <polygon points="200,210 225,180 250,210"/>
+    <rect x="950" y="210" width="50" height="50"/>
+    <polygon points="950,210 975,180 1000,210"/>
+    <!-- Rapunzel tower (tall) far right -->
+    <rect x="1080" y="60" width="60" height="200"/>
+    <polygon points="1070,60 1110,10 1150,60"/>
+    <rect x="1075" y="100" width="70" height="10" fill="#5b3a8e"/>
+  </g>
+  <!-- flags -->
+  <g stroke="#fff4b0" stroke-width="2">
+    <line x1="600" y1="40" x2="600" y2="20"/>
+    <polygon points="600,20 615,28 600,36" fill="#ff7fb6"/>
+    <line x1="1110" y1="10" x2="1110" y2="-10"/>
+    <polygon points="1110,-10 1125,-2 1110,6" fill="#ff7fb6"/>
+  </g>
+  <!-- windows lit -->
+  <g fill="#ffd86b" opacity=".9">
+    <rect x="560" y="180" width="14" height="20"/>
+    <rect x="626" y="180" width="14" height="20"/>
+    <rect x="455" y="200" width="10" height="16"/>
+    <rect x="715" y="200" width="10" height="16"/>
+    <rect x="1095" y="140" width="14" height="18"/>
+    <rect x="1095" y="180" width="14" height="18"/>
+  </g>
+</svg>
+
+<footer>
+  <div style="font-family:'Cinzel Decorative',serif;font-size:1rem;letter-spacing:.2em;color:#ffd86b;margin-bottom:10px">✦ REINO DE CORONA ✦</div>
+  Feito com <span class="heart">♥</span> para a princesa Maria Eduarda
+  <div style="margin-top:10px;font-size:1rem;color:#fff;opacity:.85">Toque em qualquer lugar e deixe corações flutuarem ✨</div>
+  <div style="margin-top:18px;font-size:.95rem;opacity:.7">"E viveram felizes para sempre…"</div>
+</footer>
+
+<script>
+  /* ===== Lanterns ===== */
+  const lanternsBox = document.getElementById('lanterns');
+  for(let i=0;i<28;i++){
+    const l=document.createElement('div');
+    l.className='lantern';
+    l.style.left=(Math.random()*100)+'%';
+    l.style.animationDuration=(10+Math.random()*18)+'s';
+    l.style.animationDelay=(-Math.random()*20)+'s';
+    l.style.transform=`scale(${.6+Math.random()*1.2})`;
+    lanternsBox.appendChild(l);
+  }
+
+  /* ===== Sparkles around page ===== */
+  for(let i=0;i<60;i++){
+    const s=document.createElement('div');
+    s.className='sparkle';
+    s.style.left=(Math.random()*100)+'%';
+    s.style.top=(Math.random()*100)+'%';
+    s.style.animationDelay=(Math.random()*3)+'s';
+    document.body.appendChild(s);
+  }
+
+  /* ===== Falling petals ===== */
+  for(let i=0;i<22;i++){
+    const p=document.createElement('div');
+    p.className='petal';
+    p.style.left=(Math.random()*100)+'%';
+    p.style.animationDuration=(10+Math.random()*16)+'s';
+    p.style.animationDelay=(-Math.random()*20)+'s';
+    const tint = ['#ff7fb6','#ffd1e8','#e2c6f5','#fff4b0'][Math.floor(Math.random()*4)];
+    p.style.background = `radial-gradient(circle, #fff, ${tint})`;
+    document.body.appendChild(p);
+  }
+
+  /* ===== Countdown to 01/07/2026 (até o fim do dia 30/06) ===== */
+  function tickCountdown(){
+    const target = new Date('2026-07-01T00:00:00').getTime();
+    const now = Date.now();
+    let diff = Math.max(0, target - now);
+    const d = Math.floor(diff/86400000); diff -= d*86400000;
+    const h = Math.floor(diff/3600000); diff -= h*3600000;
+    const m = Math.floor(diff/60000); diff -= m*60000;
+    const s = Math.floor(diff/1000);
+    document.getElementById('cd-d').textContent = String(d).padStart(2,'0');
+    document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
+    document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
+    document.getElementById('cd-s').textContent = String(s).padStart(2,'0');
+  }
+  tickCountdown(); setInterval(tickCountdown,1000);
+
+  /* ===== Cursor trail (golden stardust) ===== */
+  let trailLast = 0;
+  document.addEventListener('mousemove', (e)=>{
+    const now = Date.now(); if(now - trailLast < 35) return; trailLast = now;
+    const t = document.createElement('div');
+    t.className = 'trail';
+    t.style.left = e.clientX + 'px';
+    t.style.top = e.clientY + 'px';
+    document.body.appendChild(t);
+    setTimeout(()=>t.remove(), 900);
+  });
+
+  /* ===== Photos: fotos fixas, edite em fotos/ no VS Code ===== */
+
+  /* ===== Messages: fixas, edite direto no HTML ===== */
+
+  /* ===== Sync braid SVG to page height ===== */
+  function syncBraid(){
+    const track = document.getElementById('braidTrack');
+    const h = document.body.scrollHeight;
+    track.style.height = h + 'px';
+    const svg = track.querySelector('svg');
+    svg.setAttribute('viewBox', `0 0 300 ${h}`);
+    // rewrite braid path proportionally
+    const segs = Math.max(6, Math.floor(h/250));
+    const segH = h/segs;
+    let d = `M150,0 `;
+    for(let i=1;i<=segs;i++){
+      const cx = i%2===0?60:240;
+      const cy = (i-0.5)*segH;
+      const ex = 150;
+      const ey = i*segH;
+      d += `C ${cx},${cy-segH*0.3} ${cx},${cy+segH*0.3} ${ex},${ey} `;
+    }
+    svg.querySelectorAll('path').forEach((p,idx)=>{
+      if(idx<2) p.setAttribute('d', d);
+    });
+    // flowers along braid
+    const flowersG = document.getElementById('braidFlowers');
+    flowersG.innerHTML = '';
+    const totalFlowers = Math.floor(h/220);
+    for(let i=0;i<totalFlowers;i++){
+      const t = (i+1)/(totalFlowers+1);
+      const y = t*h;
+      const x = 150 + Math.sin(i*1.8)*70;
+      flowersG.innerHTML += `
+        <g transform="translate(${x},${y})">
+          <circle r="10" fill="#ff7fb6" opacity=".95"/>
+          <circle cx="-9" cy="0" r="7" fill="#ffb6c1"/>
+          <circle cx="9" cy="0" r="7" fill="#ffb6c1"/>
+          <circle cx="0" cy="-9" r="7" fill="#ffb6c1"/>
+          <circle cx="0" cy="9" r="7" fill="#ffb6c1"/>
+          <circle r="4" fill="#ffe07a"/>
+        </g>`;
+    }
+    // braid weave hatches
+    const weave = document.getElementById('braidWeave');
+    weave.innerHTML = '';
+    const step = 14;
+    for(let y=10;y<h-10;y+=step){
+      const offset = Math.sin(y/120)*90;
+      const cx = 150 + offset;
+      const tilt = (y/step)%2===0?-1:1;
+      weave.innerHTML += `<path d="M${cx-22},${y} Q${cx},${y+tilt*4} ${cx+22},${y}" stroke="#c79a1faa" stroke-width="2.5" fill="none"/>`;
+    }
+  }
+  window.addEventListener('load', ()=>{ syncBraid(); setTimeout(syncBraid,300); });
+  window.addEventListener('resize', syncBraid);
+  // re-sync when images load
+  document.addEventListener('load', syncBraid, true);
+
+  /* ===== Click hearts ===== */
+  const HEARTS = ['❤','💛','💜','💖','💗','💝'];
+  document.addEventListener('click', (e)=>{
+    const h = document.createElement('div');
+    h.className = 'click-heart';
+    h.textContent = HEARTS[Math.floor(Math.random()*HEARTS.length)];
+    h.style.left = e.clientX + 'px';
+    h.style.top = e.clientY + 'px';
+    h.style.color = ['#ff3b6b','#f5d24a','#b990e0','#ff7fb6'][Math.floor(Math.random()*4)];
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(), 1600);
+  });
+
+  /* ===== Music player (removido) ===== */
+</script>
+</body>
+</html>
